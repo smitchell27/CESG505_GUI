@@ -1,6 +1,7 @@
 
 from PyQt6.QtWidgets import QFrame, QLabel, QLineEdit, QGridLayout, QPushButton, QTextBrowser
 
+# Functioning File
 
 class CardApp(QFrame):
 
